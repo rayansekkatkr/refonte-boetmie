@@ -1,0 +1,17 @@
+logo https://static.wixstatic.com/media/dc562e_403ec47809834c6fb22af3e7e78c3472~mv2.png/v1/fill/w_855,h_143,al_c,lg_1,q_85,enc_avif,quality_auto/BO%26MIE%20Boulangerie%20Creative.png
+hero-visual https://static.wixstatic.com/media/dc562e_96ebd209820a492aa3925c8c196cc0a1~mv2.png
+brunch https://static.wixstatic.com/media/dc562e_5806e190c1ce44958a2f78ae32ff75aa~mv2.jpg/v1/fill/w_992,h_1000,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Brunch%20BO%26MIE_JPG.jpg
+pain-hero https://static.wixstatic.com/media/dc562e_18062e9ce17746ed9f2bc33a73163eb7~mv2.jpg/v1/fill/w_995,h_790,q_90,enc_avif,quality_auto/dc562e_18062e9ce17746ed9f2bc33a73163eb7~mv2.jpg
+viennoiserie https://static.wixstatic.com/media/dc562e_09035335db834326be16c436c14c4ae2~mv2.jpg/v1/fill/w_995,h_995,q_90,enc_avif,quality_auto/dc562e_09035335db834326be16c436c14c4ae2~mv2.jpg
+atelier https://static.wixstatic.com/media/dc562e_41cd149ce8ac496b996be0c61be8fab7~mv2.jpg/v1/fill/w_995,h_745,q_90,enc_avif,quality_auto/dc562e_41cd149ce8ac496b996be0c61be8fab7~mv2.jpg
+patisserie https://static.wixstatic.com/media/dc562e_9a9e60601aa64a11bc211120be38c2e4~mv2.jpg/v1/fill/w_995,h_745,q_90,enc_avif,quality_auto/dc562e_9a9e60601aa64a11bc211120be38c2e4~mv2.jpg
+collection https://static.wixstatic.com/media/dc562e_eea66efba4fc4f00ab99e3b956a82e5e~mv2.jpg/v1/fill/w_995,h_1155,q_90,enc_avif,quality_auto/dc562e_eea66efba4fc4f00ab99e3b956a82e5e~mv2.jpg
+artisan https://static.wixstatic.com/media/dc562e_c3393db6d4ee4c6397241ba6ef818ef7~mv2.jpg/v1/fill/w_995,h_1325,q_90,enc_avif,quality_auto/dc562e_c3393db6d4ee4c6397241ba6ef818ef7~mv2.jpg
+store-rivoli https://static.wixstatic.com/media/dc562e_8919b981c86c4cc6b5090b53f5053959~mv2.jpg/v1/crop/x_489,y_0,w_4023,h_3334/fill/w_552,h_314,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/BO%26MIE%20Rivoli%20boulangerie%20paris%201.jpg
+store-turbigo https://static.wixstatic.com/media/dc562e_2bd6ba76bede4ffda6d1b65501a3fbae~mv2.jpg/v1/fill/w_552,h_314,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/BO%26MIE%20Turbigo%20boulangerie%20paris%202.jpg
+store-stmartin https://static.wixstatic.com/media/dc562e_38235b20d6fd4bc4a09832091873a426~mv2.webp/v1/fill/w_552,h_314,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/BO%26MIE%20Saint%20Martin%20boulangerie%20paris%203.webp
+store-hotelville https://static.wixstatic.com/media/dc562e_c9ce9dde95464ceab805e29923e3b551~mv2.jpg/v1/fill/w_552,h_314,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/BO%26MIE%20H%C3%B4tel%20de%20Ville%20boulangerie%20paris%204.jpg
+store-stmichel https://static.wixstatic.com/media/dc562e_1e0926d1ce054d268f7ba6255f5cc206~mv2.jpg/v1/fill/w_552,h_314,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/BO%26MIE%20St%20Michel%20boulangerie%20paris%205_JPG.jpg
+store-barcelona https://static.wixstatic.com/media/dc562e_e774146f84b64e74b3122cefd5202c2b~mv2.jpg/v1/crop/x_245,y_0,w_1283,h_1063/fill/w_552,h_314,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/BO%26MIE%20Barcelone%20boulangerie%20fran%C3%A7aise%20barcelone.jpg
+store-jeddah https://static.wixstatic.com/media/dc562e_bb7ebb27916a43ac9814b35d6f94dd41~mv2.jpeg/v1/fill/w_552,h_314,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/BO%26MIE%20Arabie%20Saoudite%20Jeddah.jpeg
+store-seoul https://static.wixstatic.com/media/dc562e_cf9a0a2bfbdd4a71ac32e83c38f84c42~mv2.jpg/v1/crop/x_0,y_1280,w_2065,h_1174/fill/w_552,h_314,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/20250227_054409.jpg
